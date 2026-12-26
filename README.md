@@ -1,44 +1,52 @@
 # ICIK Robot Connectors Registry
 
-**Discover. Verify. Connect.**
+**Connector compatibility registry / Registre de compatibilité des connecteurs**
 
-An Icikonshop Robotics initiative.
+[English](#english) · [Français](#français)
 
-## Vision / Notre vision
+## English
 
-Create a transparent, versioned registry of robotics connectors and their compatibility evidence.
+An Icikonshop Robotics initiative supporting future interoperability.
 
-Créer un catalogue transparent et versionné des connecteurs robotiques et de leurs niveaux de validation.
+### Planned scope
 
-## Planned registry metadata / Métadonnées envisagées
+Proposed metadata: manufacturer, model, firmware, maintainer, license, capabilities, permissions, dependencies, safety, test evidence, dates and revocation. Proposed validation levels: experimental, simulation, laboratory, internally validated and manufacturer-approved only with documented evidence.
 
-- Manufacturer, robot model and firmware version.
-- Connector version, maintainer, license and supported capabilities.
-- Required permissions, dependencies and safety limitations.
-- Test evidence, compatibility status and review date.
-- Revocation, deprecation and security notices.
+### Participation and status
 
-## Proposed validation levels / Niveaux de validation proposés
+Propose requirements through [GitHub Issues](https://github.com/Icikonshop/icik-robot-connectors-registry/issues). Use synthetic data; do not disclose credentials, personal information or proprietary third-party code. Physical integration requires explicit authorization and independent safety controls.
 
-- Experimental: unverified community proposal.
-- Simulation: tested against simulated devices.
-- LAB: controlled hardware testing.
-- Internally validated: reviewed against defined ICIK criteria.
-- Manufacturer-approved: only with documented manufacturer agreement.
+Early-stage public presentation. No actual registry entries, certification or verified compatibility. Licensing remains under review; no open-source license is granted.
 
-These levels are proposals, not regulatory certification or guarantees of safety.
+## Français
+
+Une initiative d'Icikonshop Robotics pour la future interopérabilité.
+
+### Périmètre envisagé
+
+Métadonnées envisagées : fabricant, modèle, firmware, mainteneur, licence, capacités, permissions, dépendances, sécurité, preuves de tests, dates et révocation. Niveaux envisagés : expérimental, simulation, laboratoire, validation interne et approbation fabricant uniquement sur preuve documentée.
+
+### Participation et statut
+
+Proposez vos besoins via les [Issues GitHub](https://github.com/Icikonshop/icik-robot-connectors-registry/issues). Utilisez des données fictives ; ne divulguez ni identifiants, ni données personnelles, ni code propriétaire tiers. L'intégration physique exige une autorisation explicite et des contrôles de sécurité indépendants.
+
+Présentation publique en phase initiale. Aucune entrée effective, certification ni compatibilité vérifiée. Les licences restent en étude ; aucune licence open source n'est accordée.
 
 ## Related projects / Projets associés
 
-- [ICIK Robot Connectors](https://github.com/Icikonshop/icik-robot-connectors)
-- [ICIK Robot Brain SDK](https://github.com/Icikonshop/icik-robot-brain-sdk)
+- [icik-robot-connectors](https://github.com/Icikonshop/icik-robot-connectors)
+- [icik-robot-brain-sdk](https://github.com/Icikonshop/icik-robot-brain-sdk)
+- [ICIK Robotics Community](https://github.com/Icikonshop/icik-robotics-community)
 
-## Get involved / Participer
+## Community documents / Documents communautaires
 
-Suggest registry requirements through GitHub Issues. Do not submit secrets, personal data or unauthorized third-party material.
+- [CONTRIBUTING](https://github.com/Icikonshop/icik-robotics-community/blob/main/CONTRIBUTING.md)
+- [CODE_OF_CONDUCT](https://github.com/Icikonshop/icik-robotics-community/blob/main/CODE_OF_CONDUCT.md)
+- [SECURITY](https://github.com/Icikonshop/icik-robotics-community/blob/main/SECURITY.md)
+- [GOVERNANCE](https://github.com/Icikonshop/icik-robotics-community/blob/main/GOVERNANCE.md)
+- [LICENSING](https://github.com/Icikonshop/icik-robotics-community/blob/main/LICENSING.md)
+- [ROADMAP](https://github.com/Icikonshop/icik-robotics-community/blob/main/ROADMAP.md)
+- [SAFETY](https://github.com/Icikonshop/icik-robotics-community/blob/main/SAFETY.md)
+- [PARTNERSHIPS](https://github.com/Icikonshop/icik-robotics-community/blob/main/PARTNERSHIPS.md)
 
-## Status and licensing / Statut et licence
-
-Early-stage public presentation. No connector entries, certified compatibility or manufacturer partnerships are announced. Software licensing remains under review.
-
-© 2026 Icikonshop SASU. All rights reserved.
+© 2026 Icikonshop SASU. All rights reserved / Tous droits réservés.
