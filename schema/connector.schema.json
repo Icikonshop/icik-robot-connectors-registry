@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ICIK fictional connector metadata draft 0.1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "connector_id", "version", "mode", "status", "capabilities", "evidence"],
+  "properties": {
+    "schema_version": {"const": "0.1.0"},
+    "connector_id": {"type": "string", "pattern": "^demo-[a-z0-9-]{1,48}$"},
+    "version": {"const": "0.1.0"},
+    "mode": {"const": "simulation-only"},
+    "status": {"enum": ["experimental", "simulation-tested", "revoked"]},
+    "capabilities": {"type": "array", "uniqueItems": true, "minItems": 1,
+      "items": {"enum": ["describe-capabilities", "read-status"]}},
+    "evidence": {"enum": ["none", "local-synthetic-tests"]}
+  },
+  "allOf": [
+    {"if": {"properties": {"status": {"const": "simulation-tested"}}},
+      "then": {"properties": {"evidence": {"const": "local-synthetic-tests"}}}},
+    {"if": {"properties": {"status": {"const": "experimental"}}},
+      "then": {"properties": {"evidence": {"const": "none"}}}}
+  ]
+}

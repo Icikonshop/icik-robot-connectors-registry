@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.1.0",
+  "connector_id": "demo-grid-status",
+  "version": "0.1.0",
+  "mode": "simulation-only",
+  "status": "simulation-tested",
+  "capabilities": ["describe-capabilities", "read-status"],
+  "evidence": "local-synthetic-tests"
+}

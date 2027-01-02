@@ -1,0 +1,3 @@
+# Licensing / Licences
+
+Proposed scope for review: original code, schema and tests under [Apache-2.0](LICENSE); original explanatory docs and fictional JSON fixtures under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), attribution Icikonshop SASU and indication of changes. Art, marks, confidential technologies, patent rights and third-party material excluded. Dependencies retain their own licenses. / Proposition soumise à revue : code, schéma et tests sous Apache-2.0 ; documentation explicative originale et fiches JSON fictives sous CC BY 4.0 ; attribution Icikonshop SASU et indication des modifications. Illustrations, marques, technologies confidentielles, brevets et contenus tiers exclus. Les dépendances gardent leurs propres licences.
