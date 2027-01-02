@@ -1,5 +1,7 @@
 # ICIK Robot Connectors Registry
 
+![Concept illustration — not a real product or certification](assets/registry-hero.png)
+
 **Connector compatibility registry / Registre de compatibilité des connecteurs**
 
 [English](#english) · [Français](#français)
@@ -32,6 +34,22 @@ Proposez vos besoins via les [Issues GitHub](https://github.com/Icikonshop/icik-
 
 Présentation publique en phase initiale. Aucune entrée effective, certification ni compatibilité vérifiée. Les licences restent en étude ; aucune licence open source n'est accordée.
 
+## Prototype / Brouillon v0.1.0
+
+Draft v0.1.0 provides a local registry and query CLI using the connector schema. It validates metadata, rejects duplicate IDs/versions, and filters out experimental and revoked entries when searching supported fictional capabilities. The returned status is metadata, not independent evidence of real compatibility.
+
+Le brouillon v0.1.0 fournit un registre local et une CLI utilisant le schéma des connecteurs. Il valide les métadonnées, refuse les doublons identifiant/version et exclut les entrées expérimentales et révoquées lors de la recherche. Les statuts sont des métadonnées, pas une preuve indépendante de compatibilité réelle.
+
+Use an isolated Python environment / Utiliser un environnement Python isolé :
+
+```sh
+python -m pip install -r requirements.txt
+python registry.py examples/demo-connector.json --capability read-status
+python -m unittest discover -s tests -v
+```
+
+[Local licensing / Licences](LICENSING.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md)
+
 ## Related projects / Projets associés
 
 - [icik-robot-connectors](https://github.com/Icikonshop/icik-robot-connectors)
@@ -49,4 +67,4 @@ Présentation publique en phase initiale. Aucune entrée effective, certificatio
 - [SAFETY](https://github.com/Icikonshop/icik-robotics-community/blob/main/SAFETY.md)
 - [PARTNERSHIPS](https://github.com/Icikonshop/icik-robotics-community/blob/main/PARTNERSHIPS.md)
 
-© 2026 Icikonshop SASU. All rights reserved / Tous droits réservés.
+© 2026–2027 Icikonshop SASU. See / Voir [LICENSING.md](LICENSING.md).
